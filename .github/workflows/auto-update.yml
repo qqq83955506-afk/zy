@@ -27,8 +27,14 @@ jobs:
       - name: Run live check
         run: python3 iptv_check.py https://iptv-org.github.io/iptv/countries/cn.m3u iptv_cn .
 
-      - name: Publish index.m3u8
+      - name: Publish index.m3u8 (guard against empty result)
         run: |
+          COUNT=$(grep -c '^#EXTINF' iptv_cn_working.m3u8 || true)
+          echo "可用频道数: $COUNT"
+          if [ "$COUNT" -lt 10 ]; then
+            echo "::warning::测活结果仅 $COUNT 条（GitHub Actions 海外节点访问国内源受限），保留原 index.m3u8 不覆盖"
+            exit 0
+          fi
           cp iptv_cn_working.m3u8 index.m3u8
           cp iptv_cn_report.md report.md
 
