@@ -1,20 +1,36 @@
 #EXTM3U x-tvg-url="https://iptv-org.github.io/iptv/epg.xml"
 #EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视",CCTV-1 综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视",CCTV-1 综合
+http://183.129.255.66:8480/hls/1/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视",CCTV-1 综合
+http://120.40.39.246:352/newlive/live/hls/1/live.m3u8
+#EXTINF:-1 tvg-name="CCTV-1 综合" group-title="央视",CCTV-1 综合
+http://107.150.60.122/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视",CCTV-2 财经
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视",CCTV-2 财经
 http://107.150.60.122/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视",CCTV-2 财经
+http://218.13.170.98:9901/tsfile/live/0002_1.m3u8
+#EXTINF:-1 tvg-name="CCTV-2 财经" group-title="央视",CCTV-2 财经
+http://183.11.239.36:808/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-3 综艺" group-title="央视",CCTV-3 综艺
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-3 综艺" group-title="央视",CCTV-3 综艺
+http://121.57.88.206:898/hls/3/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-3 综艺" group-title="央视",CCTV-3 综艺
 http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-3 综艺" group-title="央视",CCTV-3 综艺
-http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
+http://124.90.45.52:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" group-title="央视",CCTV-4 中文国际
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" group-title="央视",CCTV-4 中文国际
 http://107.150.60.122/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际" group-title="央视",CCTV-4 中文国际
+http://192.151.150.154/live/cctv4k.m3u8
+#EXTINF:-1 tvg-name="CCTV-4 中文国际" group-title="央视",CCTV-4 中文国际
+http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-5 体育" group-title="央视",CCTV-5 体育
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 体育" group-title="央视",CCTV-5 体育
@@ -25,42 +41,70 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-6 电影" group-title="央视",CCTV-6 电影
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+#EXTINF:-1 tvg-name="CCTV-6 电影" group-title="央视",CCTV-6 电影
+http://107.150.60.122/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" group-title="央视",CCTV-7 国防军事
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" group-title="央视",CCTV-7 国防军事
+http://120.237.39.10:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="CCTV-7 国防军事" group-title="央视",CCTV-7 国防军事
 http://107.150.60.122/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-7 国防军事" group-title="央视",CCTV-7 国防军事
+http://183.11.239.36:808/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" group-title="央视",CCTV-8 电视剧
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" group-title="央视",CCTV-8 电视剧
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+http://112.46.85.60:8009/hls/8/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-8 电视剧" group-title="央视",CCTV-8 电视剧
+http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧" group-title="央视",CCTV-8 电视剧
 http://107.150.60.122/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央视",CCTV-9 纪录
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央视",CCTV-9 纪录
-http://107.150.60.122/live/cctv9hd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 #EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央视",CCTV-9 纪录
-http://198.204.228.26/live/cctv9hd.m3u8
+http://183.11.239.36:808/hls/27/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央视",CCTV-9 纪录
 http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-10 科教" group-title="央视",CCTV-10 科教
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-10 科教" group-title="央视",CCTV-10 科教
+http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CCTV-10 科教" group-title="央视",CCTV-10 科教
+http://183.11.239.36:808/hls/28/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" group-title="央视",CCTV-11 戏曲
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-11 戏曲" group-title="央视",CCTV-11 戏曲
+http://183.11.239.36:808/hls/29/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-11 戏曲" group-title="央视",CCTV-11 戏曲
+http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w744036192_b1000000.m3u8
+#EXTINF:-1 tvg-name="CCTV-12 社会与法" group-title="央视",CCTV-12 社会与法
+http://120.237.39.10:9901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="CCTV-12 社会与法" group-title="央视",CCTV-12 社会与法
+http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" group-title="央视",CCTV-12 社会与法
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" group-title="央视",CCTV-12 社会与法
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd
+http://222.223.41.27:8888/hls/12/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-13 新闻" group-title="央视",CCTV-13 新闻
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-13 新闻" group-title="央视",CCTV-13 新闻
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
+https://event.pull.hebtv.com/jishi/cp1.m3u8
+#EXTINF:-1 tvg-name="CCTV-13 新闻" group-title="央视",CCTV-13 新闻
+http://223.78.65.165:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-13 新闻" group-title="央视",CCTV-13 新闻
+http://107.150.60.122/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-name="CCTV-14 少儿" group-title="央视",CCTV-14 少儿
+https://event.pull.hebtv.com/jishi/cp2.m3u8
 #EXTINF:-1 tvg-name="CCTV-14 少儿" group-title="央视",CCTV-14 少儿
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-14 少儿" group-title="央视",CCTV-14 少儿
 http://107.150.60.122/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-14 少儿" group-title="央视",CCTV-14 少儿
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
+http://223.78.65.165:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-15 音乐" group-title="央视",CCTV-15 音乐
+http://183.11.239.36:808/hls/102/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-15 音乐" group-title="央视",CCTV-15 音乐
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV-15 音乐" group-title="央视",CCTV-15 音乐
@@ -70,91 +114,125 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" group-title="央视",CCTV-16 奥林匹克
 http://183.11.239.36:808/hls/169/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" group-title="央视",CCTV-16 奥林匹克
-http://198.204.228.26/live/cctv16hd.m3u8
+http://107.150.60.122/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" group-title="央视",CCTV-16 奥林匹克
 http://173.208.212.130:8181/1080p/cctv16.m3u8
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" group-title="央视",CCTV-16 奥林匹克
-http://107.150.60.122/live/cctv16hd.m3u8
+http://198.204.228.26/live/cctv16hd.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
-http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
+http://39.165.39.49:85/tsfile/live/1149_1.m3u8?key=txiptv&amp;authid=0
 #EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
-http://198.204.228.26/live/dnwshd.m3u8
+http://xhyx.gz.cn:1698/hls/88/index.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="卫视",东南卫视
 http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
 http://110.72.58.126:8181/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
-http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+http://173.208.212.130:8181/720p/dfws.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
-http://111.4.82.49:8008/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+http://120.198.95.220:9901/tsfile/live/1007_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
 http://38.75.136.137:98/gslb/dsdqpub/ynwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
-http://198.204.228.26/live/ynwshd.m3u8
-#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
 http://107.150.60.122/live/ynwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
+http://198.204.228.26/live/ynwshd.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://cssbyd.imwork.net:8082/hls/44/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
-http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
-http://198.204.228.26/live/nmgws.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
+http://183.11.239.36:808/hls/41/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
 http://49.221.17.156/hls/30/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
 http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
-http://107.150.60.122/live/bjwshd.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
-http://198.204.228.26/live/bjwshd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://183.11.239.36:808/hls/10/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
 http://49.221.17.156/hls/19/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
 http://107.150.60.122/live/jlwshd.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
 http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
 http://107.150.60.122/live/scwshd.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://120.237.39.10:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
+http://183.11.239.36:808/hls/42/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
+http://27.129.145.110:4433/hls/29/index.m3u8
 #EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
+http://120.237.39.10:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
-http://107.150.60.122/live/nxws.m3u8
+http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://118.193.115.2:9901/tsfile/live/0112_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://107.150.60.122/live/nxws.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
-http://198.204.228.26/live/ahwshd.m3u8
+http://27.129.145.110:4433/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
-http://107.150.60.122/live/ahwshd.m3u8
+http://39.165.39.49:85/tsfile/live/1134_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
+http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+http://27.129.145.110:4433/hls/31/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
-#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
-http://198.204.228.26/live/sxwshd.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
 http://107.150.60.122/live/sxwshd.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+http://198.204.228.26/live/sxwshd.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://183.11.239.36:808/hls/80/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
 http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
-http://107.150.60.122/live/gdwshd.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
 http://198.204.228.26/live/gxwshd.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
 http://107.150.60.122/live/gxwshd.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
-#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
-http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
+https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://118.193.115.2:9901/tsfile/live/0110_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
 http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 #EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
@@ -163,6 +241,12 @@ http://107.150.60.122/live/jswshd.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://183.11.239.36:808/hls/38/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+http://107.150.60.122/live/jxwshd.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+http://192.151.150.154/live/jxwshd.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
 http://198.204.228.26/live/jxwshd.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
@@ -174,81 +258,105 @@ http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://120.237.39.10:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
 http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://107.150.60.122/live/hawshd.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
 http://107.150.60.122/live/zjwshd.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
-http://38.75.136.137:98/gslb/dsdqpub/hbwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
+http://183.11.239.36:808/hls/124/index.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
+http://cssbyd.imwork.net:8082/hls/31/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
 http://107.150.60.122/live/hbwshd.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
+http://198.204.228.26/live/hbwshd.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
+http://192.151.150.154/live/hbwshd.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
-http://38.75.136.137:98/gslb/dsdqpub/hnwshd.m3u8?auth=testpub
+http://107.150.60.122/live/hnwshd.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
+http://192.151.150.154/live/hnwshd.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
+http://198.204.228.26/live/hnwshd.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
 http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
-http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
-http://cssbyd.imwork.net:8082/hls/48/index.m3u8
+http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://120.198.86.186:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://cssbyd.imwork.net:8082/hls/46/index.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
 http://107.150.60.122/live/xzws.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
-#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
-http://183.11.239.36:808/hls/64/index.m3u8
-#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
 http://198.204.228.26/live/xzws.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
-http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
+http://221.226.51.220:50081/newlive/live/hls/39/live.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://192.151.150.154/live/gzwshd.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
 http://107.150.60.122/live/gzwshd.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
-http://198.204.228.26/live/gzwshd.m3u8
+http://27.129.145.110:4433/hls/37/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
-http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
+http://27.129.145.110:4433/hls/30/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
 http://198.204.228.26/live/lnwshd.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://107.150.60.122/live/lnwshd.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
 #EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
 http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
+http://192.151.150.154/live/cqwshd.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
 http://198.204.228.26/live/cqwshd.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
 http://107.150.60.122/live/cqwshd.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://198.204.228.26/live/snwshd.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
 http://107.150.60.122/live/snwshd.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
 http://192.151.150.154/live/snwshd.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
 http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
 #EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
 http://38.75.136.137:98/gslb/dsdqpub/qhws.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
-http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
 http://198.204.228.26/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://107.150.60.122/live/qhws.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://27.129.145.110:4433/hls/34/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
 http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
-http://107.150.60.122/live/hljwshd.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
 #EXTINF:-1 tvg-name="BRTV卡酷少儿" group-title="地方台",BRTV卡酷少儿
 http://49.221.17.156/hls/63/index.m3u8
 #EXTINF:-1 tvg-name="BRTV纪实科教" group-title="地方台",BRTV纪实科教
@@ -286,21 +394,21 @@ https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=e2f06fec1798374266
 #EXTINF:-1 tvg-name="上海教育" group-title="地方台",上海教育
 http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7
 #EXTINF:-1 tvg-name="上海教育" group-title="地方台",上海教育
-http://107.150.60.122/live/shjy.m3u8
-#EXTINF:-1 tvg-name="上海教育" group-title="地方台",上海教育
 http://173.208.212.130:8181/720p/shjy.m3u8
+#EXTINF:-1 tvg-name="上海教育" group-title="地方台",上海教育
+http://107.150.60.122/live/shjy.m3u8
 #EXTINF:-1 tvg-name="上海点掌财经" group-title="地方台",上海点掌财经
 https://volcanopull.aniu.tv/live/aniu2/index.m3u8
 #EXTINF:-1 tvg-name="上海第一财经" group-title="地方台",上海第一财经
 http://www.ikerobot.com:1234/608780988
-#EXTINF:-1 tvg-name="上海纪实" group-title="地方台",上海纪实
-http://122.141.60.94:8888/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="上虞文化影视" group-title="地方台",上虞文化影视
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-name="上虞新闻综合" group-title="地方台",上虞新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 tvg-name="上虞综合" group-title="地方台",上虞综合
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="上视东方影视" group-title="地方台",上视东方影视
+http://www.ikerobot.com:1234/617290047
 #EXTINF:-1 tvg-name="东丰综合" group-title="地方台",东丰综合
 http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="东方" group-title="地方台",东方
@@ -309,6 +417,8 @@ http://110.72.85.118:808/hls/1004/index.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/shdsjhd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="东方影视" group-title="地方台",东方影视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shdsjhd
+#EXTINF:-1 tvg-name="东森新闻美洲" group-title="地方台",东森新闻美洲
+http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
 #EXTINF:-1 tvg-name="东莞新闻综合" group-title="地方台",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-name="东阳影视生活" group-title="地方台",东阳影视生活
@@ -367,6 +477,8 @@ http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?
 http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
 #EXTINF:-1 tvg-name="兴隆综合" group-title="地方台",兴隆综合
 https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="兵团五师双河影" group-title="地方台",兵团五师双河影
+https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
 #EXTINF:-1 tvg-name="兵团五师双河新闻综合" group-title="地方台",兵团五师双河新闻综合
 http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
 #EXTINF:-1 tvg-name="兵团八师石河子新闻综合" group-title="地方台",兵团八师石河子新闻综合
@@ -390,11 +502,11 @@ http://42.177.135.119:808/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="劲爆体育" group-title="地方台",劲爆体育
 http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="劲爆体育" group-title="地方台",劲爆体育
-http://198.204.228.26/live/jbtyhd.m3u8
+http://192.151.150.154/live/jbtyhd.m3u8
 #EXTINF:-1 tvg-name="劲爆体育" group-title="地方台",劲爆体育
 http://38.75.136.137:98/gslb/dsdqbv/jbtyhd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="劲爆体育" group-title="地方台",劲爆体育
-http://192.151.150.154/live/jbtyhd.m3u8
+http://198.204.228.26/live/jbtyhd.m3u8
 #EXTINF:-1 tvg-name="勇闯都市丛林" group-title="地方台",勇闯都市丛林
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/221e94ad951d4001b106d3c5af785537/1200.m3u8
 #EXTINF:-1 tvg-name="北京" group-title="地方台",北京
@@ -406,9 +518,9 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/G_BEIJINGJS-HQ.m3
 #EXTINF:-1 tvg-name="北京纪实8K" group-title="地方台",北京纪实8K
 http://38.75.136.137:98/gslb/dsdqbv/btv3.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="北京纪实8K" group-title="地方台",北京纪实8K
-http://198.204.228.26/live/btv3.m3u8
-#EXTINF:-1 tvg-name="北京纪实8K" group-title="地方台",北京纪实8K
 http://173.208.212.130:8181/720p/btv3.m3u8
+#EXTINF:-1 tvg-name="北京纪实8K" group-title="地方台",北京纪实8K
+http://107.150.60.122/live/btv3.m3u8
 #EXTINF:-1 tvg-name="北京纪实科教" group-title="地方台",北京纪实科教
 http://38.75.136.137:98/gslb/dsdqpub/btv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="半岛新闻「阿拉伯」" group-title="地方台",半岛新闻「阿拉伯」
@@ -431,10 +543,10 @@ http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="地方台",南京新闻综合
 http://www.ikerobot.com:1234/838109047
+#EXTINF:-1 tvg-name="南充综合" group-title="地方台",南充综合
+http://120.33.232.246:5000/relay/sichuan-cities-nctv1.m3u8
 #EXTINF:-1 tvg-name="南国都市" group-title="地方台",南国都市
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-#EXTINF:-1 tvg-name="南国都市" group-title="地方台",南国都市
-http://r.jdshipin.com/nWaZO
 #EXTINF:-1 tvg-name="南宁影视" group-title="地方台",南宁影视
 http://110.72.58.126:8181/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="南宁都市生活" group-title="地方台",南宁都市生活
@@ -445,8 +557,6 @@ https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=cd7149011798374266
 http://www.ikerobot.com:1234/614961829
 #EXTINF:-1 tvg-name="南通新闻综合" group-title="地方台",南通新闻综合
 http://www.ikerobot.com:1234/955227985
-#EXTINF:-1 tvg-name="卡酷动画" group-title="地方台",卡酷动画
-http://122.141.60.94:8888/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="地方台",卡酷少儿
 http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="地方台",卡酷少儿
@@ -454,7 +564,7 @@ http://38.75.136.137:98/gslb/dsdqpub/btvkk.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="地方台",卡酷少儿
 http://107.150.60.122/live/btvkk.m3u8
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="地方台",卡酷少儿
-http://198.204.228.26/live/btvkk.m3u8
+http://192.151.150.154/live/btvkk.m3u8
 #EXTINF:-1 tvg-name="双辽综合" group-title="地方台",双辽综合
 http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="古县综合" group-title="地方台",古县综合
@@ -466,29 +576,15 @@ http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
 #EXTINF:-1 tvg-name="句容生活" group-title="地方台",句容生活
 http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="吉林乡村" group-title="地方台",吉林乡村
-http://122.141.60.94:8888/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="吉林乡村" group-title="地方台",吉林乡村
 http://120.33.232.246:5000/proxy/jlntv-rural.m3u8
-#EXTINF:-1 tvg-name="吉林影视" group-title="地方台",吉林影视
-http://122.141.60.94:8888/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林影视" group-title="地方台",吉林影视
 http://120.33.232.246:5000/proxy/jlntv-movies.m3u8
 #EXTINF:-1 tvg-name="吉林教育" group-title="地方台",吉林教育
 http://49.221.17.156/hls/26/index.m3u8
-#EXTINF:-1 tvg-name="吉林教育" group-title="地方台",吉林教育
-http://122.141.60.94:8888/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林新闻综合" group-title="地方台",吉林新闻综合
 http://120.33.232.246:5000/proxy/jlntv-jilin-city.m3u8
 #EXTINF:-1 tvg-name="吉林生活" group-title="地方台",吉林生活
-http://122.141.60.94:8888/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="吉林生活" group-title="地方台",吉林生活
 http://120.33.232.246:5000/proxy/jlntv-life.m3u8
-#EXTINF:-1 tvg-name="吉林综艺" group-title="地方台",吉林综艺
-http://122.141.60.94:8888/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="吉林综艺文化" group-title="地方台",吉林综艺文化
-http://120.33.232.246:5000/proxy/jlntv-variety-culture.m3u8
-#EXTINF:-1 tvg-name="吉林都市" group-title="地方台",吉林都市
-http://122.141.60.94:8888/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林都市" group-title="地方台",吉林都市
 http://120.33.232.246:5000/proxy/jlntv-city.m3u8
 #EXTINF:-1 tvg-name="吉林｜德惠综合" group-title="地方台",吉林｜德惠综合
@@ -510,15 +606,17 @@ http://49.221.17.156/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="名山综合" group-title="地方台",名山综合
 https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="地方台",嘉兴新闻综合
-https://ali-xwl.cztv.com/live/jiaxingds.m3u8
-#EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="地方台",嘉兴新闻综合
 http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+#EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="地方台",嘉兴新闻综合
+https://ali-xwl.cztv.com/live/jiaxingds.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="地方台",嘉兴新闻综合
 https://l.cztvcloud.com/channels/lantian/sxchannel06/1080p.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="地方台",嘉兴新闻综合
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-name="嘉峪关综合" group-title="地方台",嘉峪关综合
 http://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 tvg-name="四川科教" group-title="地方台",四川科教
+http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-name="四川｜乐至综合" group-title="地方台",四川｜乐至综合
 http://175.155.106.72:89/live1/live1.m3u8
 #EXTINF:-1 tvg-name="四川｜巴中综合" group-title="地方台",四川｜巴中综合
@@ -543,40 +641,24 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/f80446c8a43c4357af8
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/81f43884b4064750af230205752dbb63/1200.m3u8
 #EXTINF:-1 tvg-name="天津" group-title="地方台",天津
 http://110.72.85.118:808/hls/1009/index.m3u8
+#EXTINF:-1 tvg-name="天津体育" group-title="地方台",天津体育
+http://120.33.232.246:5000/proxy/tianjin-sports.m3u8
 #EXTINF:-1 tvg-name="天津影视" group-title="地方台",天津影视
 http://120.33.232.246:5000/proxy/tianjin-film.m3u8
-#EXTINF:-1 tvg-name="天津新闻" group-title="地方台",天津新闻
-http://120.33.232.246:5000/proxy/tianjin-news.m3u8
 #EXTINF:-1 tvg-name="天祝综合" group-title="地方台",天祝综合
 https://play.kankanlive.com/live/1656487214793905.m3u8
-#EXTINF:-1 tvg-name="太原-1" group-title="地方台",太原-1
-http://120.33.232.246:5000/relay/shanxi-taiyuan-1.m3u8
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="地方台",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
-#EXTINF:-1 tvg-name="夹江新闻综合" group-title="地方台",夹江新闻综合
-http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
 #EXTINF:-1 tvg-name="宁德新闻综合" group-title="地方台",宁德新闻综合
 https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=635e22601798374266
 #EXTINF:-1 tvg-name="宁德新闻综合" group-title="地方台",宁德新闻综合
 https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
-#EXTINF:-1 tvg-name="宁波影视剧" group-title="地方台",宁波影视剧
-http://120.33.232.246:5000/relay/ningbo-drama.m3u8
-#EXTINF:-1 tvg-name="宁波新闻综合" group-title="地方台",宁波新闻综合
-http://120.33.232.246:5000/relay/ningbo-news.m3u8
-#EXTINF:-1 tvg-name="宁波经济生活" group-title="地方台",宁波经济生活
-http://120.33.232.246:5000/relay/ningbo-economy.m3u8
-#EXTINF:-1 tvg-name="宁波都市文体" group-title="地方台",宁波都市文体
-http://120.33.232.246:5000/relay/ningbo-city.m3u8
-#EXTINF:-1 tvg-name="安徽公共" group-title="地方台",安徽公共
-http://120.33.232.246:5000/proxy/anhui-ggtv.m3u8
-#EXTINF:-1 tvg-name="安徽农业科教" group-title="地方台",安徽农业科教
-http://120.33.232.246:5000/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 tvg-name="安徽国际" group-title="地方台",安徽国际
-http://120.33.232.246:5000/proxy/anhui-gjtv.m3u8
 #EXTINF:-1 tvg-name="安徽影视" group-title="地方台",安徽影视
 http://120.33.232.246:5000/proxy/anhui-ystv.m3u8
 #EXTINF:-1 tvg-name="安徽经济生活" group-title="地方台",安徽经济生活
 http://120.33.232.246:5000/proxy/anhui-jjshtv.m3u8
+#EXTINF:-1 tvg-name="安徽经视" group-title="地方台",安徽经视
+http://112.123.243.37:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="安徽综艺体育" group-title="地方台",安徽综艺体育
 http://120.33.232.246:5000/proxy/anhui-zytytv.m3u8
 #EXTINF:-1 tvg-name="安徽｜固镇新闻" group-title="地方台",安徽｜固镇新闻
@@ -600,9 +682,9 @@ http://120.33.232.246:5000/iqilu-sepd
 #EXTINF:-1 tvg-name="山东教育" group-title="地方台",山东教育
 http://139.155.176.95:1905/609154353
 #EXTINF:-1 tvg-name="山东教育" group-title="地方台",山东教育
-http://183.11.239.36:808/hls/72/index.m3u8
-#EXTINF:-1 tvg-name="山东教育" group-title="地方台",山东教育
 http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8
+#EXTINF:-1 tvg-name="山东教育" group-title="地方台",山东教育
+http://183.11.239.36:808/hls/72/index.m3u8
 #EXTINF:-1 tvg-name="山东文旅" group-title="地方台",山东文旅
 http://120.33.232.246:5000/iqilu-yspd
 #EXTINF:-1 tvg-name="山东新闻" group-title="地方台",山东新闻
@@ -627,14 +709,16 @@ http://120.33.232.246:5000/relay/shanxi-culture-sports-life.m3u8
 http://120.33.232.246:5000/relay/shanxi-economy-tech.m3u8
 #EXTINF:-1 tvg-name="岭南戏曲" group-title="地方台",岭南戏曲
 http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="地方台",岭南戏曲
+http://120.33.232.246:5000/proxy/gdtv-15.m3u8
 #EXTINF:-1 tvg-name="嵊州新闻" group-title="地方台",嵊州新闻
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="嵊州新闻综合" group-title="地方台",嵊州新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 tvg-name="嵊泗综合" group-title="地方台",嵊泗综合
-http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
-#EXTINF:-1 tvg-name="嵊泗综合" group-title="地方台",嵊泗综合
 http://8.138.7.223/so/tool/live/20261107125831_00008.m3u8
+#EXTINF:-1 tvg-name="嵊泗综合" group-title="地方台",嵊泗综合
+http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
 #EXTINF:-1 tvg-name="平南综合" group-title="地方台",平南综合
 http://110.72.85.118:808/hls/6/index.m3u8
 #EXTINF:-1 tvg-name="平泉综合" group-title="地方台",平泉综合
@@ -643,6 +727,8 @@ https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="平湖新闻综合" group-title="地方台",平湖新闻综合
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="平潭综合" group-title="地方台",平潭综合
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=ea913bea1798374266
 #EXTINF:-1 tvg-name="广东体育" group-title="地方台",广东体育
 http://120.198.86.186:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东体育" group-title="地方台",广东体育
@@ -655,6 +741,8 @@ http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.33.232.246:5000/relay/gdsport-event-121656.m3u8
 #EXTINF:-1 tvg-name="广东公共" group-title="地方台",广东公共
 http://120.238.84.45:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东少儿" group-title="地方台",广东少儿
+http://120.33.232.246:5000/proxy/gdtv-54.m3u8
 #EXTINF:-1 tvg-name="广东影视" group-title="地方台",广东影视
 http://110.72.85.118:808/hls/59/index.m3u8
 #EXTINF:-1 tvg-name="广东影视" group-title="地方台",广东影视
@@ -668,7 +756,7 @@ http://183.11.239.36:808/hls/5/index.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="地方台",广东新闻
 http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广东新闻" group-title="地方台",广东新闻
-http://107.150.60.122/live/gdxw.m3u8
+http://173.208.234.146/live/gdxw.m3u8
 #EXTINF:-1 tvg-name="广东民生" group-title="地方台",广东民生
 http://112.92.129.96:9898/hls/3/index.m3u8
 #EXTINF:-1 tvg-name="广东民生" group-title="地方台",广东民生
@@ -680,19 +768,17 @@ http://192.151.150.154/live/gdgg.m3u8
 #EXTINF:-1 tvg-name="广东珠江" group-title="地方台",广东珠江
 http://112.92.129.96:9898/hls/2/index.m3u8
 #EXTINF:-1 tvg-name="广东珠江" group-title="地方台",广东珠江
-http://120.238.84.45:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东珠江" group-title="地方台",广东珠江
 http://xhyx.gz.cn:1698/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="广东珠江" group-title="地方台",广东珠江
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdzj
+http://gmxw.7766.org:808/hls/83/index.m3u8
+#EXTINF:-1 tvg-name="广东珠江" group-title="地方台",广东珠江
+http://120.238.84.45:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东纪录片" group-title="地方台",广东纪录片
 http://120.33.232.246:5000/proxy/gdtv-94.m3u8
 #EXTINF:-1 tvg-name="广元新闻综合" group-title="地方台",广元新闻综合
 http://120.33.232.246:5000/relay/sichuan-cities-gytv1.m3u8
 #EXTINF:-1 tvg-name="广元综合" group-title="地方台",广元综合
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
-#EXTINF:-1 tvg-name="广州影视" group-title="地方台",广州影视
-http://xhyx.gz.cn:1698/hls/93/index.m3u8
 #EXTINF:-1 tvg-name="广州新闻" group-title="地方台",广州新闻
 http://8.138.7.223/so/tool/live/20261104224246_00001.m3u8
 #EXTINF:-1 tvg-name="广州新闻" group-title="地方台",广州新闻
@@ -702,9 +788,9 @@ http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b56237284
 #EXTINF:-1 tvg-name="广州综合" group-title="地方台",广州综合
 https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9dd8bdb55106c41c87ad50d630b092dd&txTime=18d151ac310
 #EXTINF:-1 tvg-name="广州综合" group-title="地方台",广州综合
-http://r.jdshipin.com/iR6Gq
-#EXTINF:-1 tvg-name="广州综合" group-title="地方台",广州综合
 http://45.192.97.170:8880/play/6378.m3u8
+#EXTINF:-1 tvg-name="广州综合" group-title="地方台",广州综合
+http://r.jdshipin.com/iR6Gq
 #EXTINF:-1 tvg-name="广德生活" group-title="地方台",广德生活
 https://live.gdtv.ah.cn/live/newsTV.m3u8
 #EXTINF:-1 tvg-name="广西公共" group-title="地方台",广西公共
@@ -773,6 +859,12 @@ http://120.33.232.246:5000/proxy/ipanda-chengdu.m3u8
 http://120.33.232.246:5000/chengdu-cdtv6
 #EXTINF:-1 tvg-name="成都新闻综合" group-title="地方台",成都新闻综合
 http://120.33.232.246:5000/chengdu-cdtv1
+#EXTINF:-1 tvg-name="成都经济资讯" group-title="地方台",成都经济资讯
+http://120.33.232.246:5000/chengdu-cdtv2
+#EXTINF:-1 tvg-name="成都都市生活" group-title="地方台",成都都市生活
+http://120.33.232.246:5000/chengdu-cdtv3
+#EXTINF:-1 tvg-name="成都高新电视台" group-title="地方台",成都高新电视台
+http://120.33.232.246:5000/chengdu-gx
 #EXTINF:-1 tvg-name="扬州新闻" group-title="地方台",扬州新闻
 https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
 #EXTINF:-1 tvg-name="攀枝花新闻综合" group-title="地方台",攀枝花新闻综合
@@ -857,10 +949,6 @@ https://play.htv-1.com/tv/htv1.m3u8
 http://120.33.232.246:5000/proxy/hangzhou-general.m3u8
 #EXTINF:-1 tvg-name="杭州青少体育" group-title="地方台",杭州青少体育
 http://120.33.232.246:5000/proxy/hangzhou-youth.m3u8
-#EXTINF:-1 tvg-name="松原" group-title="地方台",松原
-http://122.141.60.94:8888/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="松原公共" group-title="地方台",松原公共
-http://122.141.60.94:8888/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="松原新闻综合" group-title="地方台",松原新闻综合
 http://120.33.232.246:5000/proxy/jlntv-songyuan.m3u8
 #EXTINF:-1 tvg-name="松潘新闻综合" group-title="地方台",松潘新闻综合
@@ -892,6 +980,8 @@ http://120.238.84.45:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="棕熊的捕鱼生活" group-title="地方台",棕熊的捕鱼生活
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/09def25492254217aba438e7403741e2/1200.m3u8
 #EXTINF:-1 tvg-name="武义新闻综合" group-title="地方台",武义新闻综合
+http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251
+#EXTINF:-1 tvg-name="武义新闻综合" group-title="地方台",武义新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 #EXTINF:-1 tvg-name="武汉一台新闻综合" group-title="地方台",武汉一台新闻综合
 http://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=894cfb3bf400ee80f6b4c1a1ed0bd3ab&txTime=760D3C40
@@ -905,8 +995,6 @@ https://live.wjyanghu.com/live/CH2.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
 #EXTINF:-1 tvg-name="永城综合" group-title="地方台",永城综合
 http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
-#EXTINF:-1 tvg-name="汕头综合" group-title="地方台",汕头综合
-http://xhyx.gz.cn:1698/hls/59/index.m3u8
 #EXTINF:-1 tvg-name="汕尾文化生活" group-title="地方台",汕尾文化生活
 http://xhyx.gz.cn:1698/hls/61/index.m3u8
 #EXTINF:-1 tvg-name="汕尾新闻综合" group-title="地方台",汕尾新闻综合
@@ -921,10 +1009,10 @@ http://110.72.85.118:808/hls/1007/index.m3u8
 http://120.33.232.246:5000/proxy/jstv-665.m3u8
 #EXTINF:-1 tvg-name="江苏国际" group-title="地方台",江苏国际
 http://120.33.232.246:5000/proxy/jstv-671.m3u8
+#EXTINF:-1 tvg-name="江苏国际" group-title="地方台",江苏国际
+http://www.ikerobot.com:1234/626064674
 #EXTINF:-1 tvg-name="江苏城市" group-title="地方台",江苏城市
 http://120.33.232.246:5000/proxy/jstv-669.m3u8
-#EXTINF:-1 tvg-name="江苏城市" group-title="地方台",江苏城市
-http://www.ikerobot.com:1234/626064714
 #EXTINF:-1 tvg-name="江苏影视" group-title="地方台",江苏影视
 http://120.33.232.246:5000/proxy/jstv-664.m3u8
 #EXTINF:-1 tvg-name="江苏教育" group-title="地方台",江苏教育
@@ -937,10 +1025,6 @@ http://120.33.232.246:5000/proxy/jstv-668.m3u8
 http://120.33.232.246:5000/proxy/jstv-663.m3u8
 #EXTINF:-1 tvg-name="江苏综艺" group-title="地方台",江苏综艺
 http://www.ikerobot.com:1234/626065193
-#EXTINF:-1 tvg-name="江西公共农业" group-title="地方台",江西公共农业
-http://120.33.232.246:5000/proxy/jxntv-public-agriculture.m3u8
-#EXTINF:-1 tvg-name="江西移动电视" group-title="地方台",江西移动电视
-http://120.33.232.246:5000/proxy/jxntv-mobile.m3u8
 #EXTINF:-1 tvg-name="汪清综合" group-title="地方台",汪清综合
 http://stream5.jlntv.cn/wq/sd/live.m3u8
 #EXTINF:-1 tvg-name="汶川新闻综合" group-title="地方台",汶川新闻综合
@@ -951,10 +1035,20 @@ https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf
 http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd
 #EXTINF:-1 tvg-name="河北" group-title="地方台",河北
 https://event.pull.hebtv.com:443/live/live101.m3u8
+#EXTINF:-1 tvg-name="河北三农" group-title="地方台",河北三农
+http://120.33.232.246:5000/relay/hebtv-10516508.m3u8
 #EXTINF:-1 tvg-name="河北农民" group-title="地方台",河北农民
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 tvg-name="河北农民" group-title="地方台",河北农民
 https://ls.qingting.fm/live/1650/64k.m3u8
+#EXTINF:-1 tvg-name="河北少儿科教" group-title="地方台",河北少儿科教
+http://120.33.232.246:5000/relay/hebtv-10516511.m3u8
+#EXTINF:-1 tvg-name="河北文旅体育" group-title="地方台",河北文旅体育
+http://120.33.232.246:5000/relay/hebtv-10516510.m3u8
+#EXTINF:-1 tvg-name="河北经济生活" group-title="地方台",河北经济生活
+http://120.33.232.246:5000/relay/hebtv-10516507.m3u8
+#EXTINF:-1 tvg-name="河北都市" group-title="地方台",河北都市
+http://120.33.232.246:5000/relay/hebtv-10516509.m3u8
 #EXTINF:-1 tvg-name="河北｜清河经济综艺" group-title="地方台",河北｜清河经济综艺
 https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="河北｜荆门公共" group-title="地方台",河北｜荆门公共
@@ -967,6 +1061,8 @@ https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8?zhebd
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 tvg-name="河南公共" group-title="地方台",河南公共
 http://120.33.232.246:5000/hntv-151
+#EXTINF:-1 tvg-name="河南电视剧" group-title="地方台",河南电视剧
+http://120.33.232.246:5000/hntv-148
 #EXTINF:-1 tvg-name="河南｜梨园" group-title="地方台",河南｜梨园
 http://live.dxhmt.cn:9080/19903718786/3159ec673c114135816d45dd52ad7396.m3u8
 #EXTINF:-1 tvg-name="河南｜焦作公共" group-title="地方台",河南｜焦作公共
@@ -979,8 +1075,10 @@ http://www.ikerobot.com:1234/639731818
 http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8
 #EXTINF:-1 tvg-name="泸县新闻综合" group-title="地方台",泸县新闻综合
 http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd
-#EXTINF:-1 tvg-name="泸县新闻综合" group-title="地方台",泸县新闻综合
-https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
+#EXTINF:-1 tvg-name="泸州新闻综合" group-title="地方台",泸州新闻综合
+http://120.33.232.246:5000/relay/sichuan-cities-lztv1.m3u8
+#EXTINF:-1 tvg-name="泸州科教生活" group-title="地方台",泸州科教生活
+http://120.33.232.246:5000/relay/sichuan-cities-lztv3.m3u8
 #EXTINF:-1 tvg-name="洛阳新闻综合" group-title="地方台",洛阳新闻综合
 https://live.lytv.com.cn/live/LYTV1.m3u8
 #EXTINF:-1 tvg-name="洛阳科教" group-title="地方台",洛阳科教
@@ -1000,15 +1098,15 @@ http://45.192.97.170:8880/play/11769.m3u8
 #EXTINF:-1 tvg-name="浙江国际" group-title="地方台",浙江国际
 http://8.138.7.223/so/tool/live/20261103204729_00008.m3u8
 #EXTINF:-1 tvg-name="浙江国际" group-title="地方台",浙江国际
-https://ali-xwl.cztv.com/live/channel101080Pnew.m3u8
-#EXTINF:-1 tvg-name="浙江国际" group-title="地方台",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江国际" group-title="地方台",浙江国际
-http://120.33.232.246:5000/relay/cztv-110.m3u8
+https://ali-xwl.cztv.com/live/channel101080Pnew.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="地方台",浙江国际
+http://45.192.97.170:8880/play/11768.m3u8
 #EXTINF:-1 tvg-name="浙江少儿" group-title="地方台",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江少儿" group-title="地方台",浙江少儿
-http://120.33.232.246:5000/relay/cztv-108.m3u8
+http://124.90.45.52:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="浙江少儿" group-title="地方台",浙江少儿
 http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8?a=1000&amp;d=83b26bacf5397c013aff782b2c4287d0&amp;k=c99bdac76cff6ddc27e750ba689b7d5b&amp;t=1704368408
 #EXTINF:-1 tvg-name="浙江影视" group-title="地方台",浙江影视
@@ -1022,31 +1120,31 @@ http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" group-title="地方台",浙江教科影视
 http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" group-title="地方台",浙江教科影视
-http://120.33.232.246:5000/relay/cztv-104.m3u8
+http://45.192.97.170:8880/play/11767.m3u8
 #EXTINF:-1 tvg-name="浙江教育" group-title="地方台",浙江教育
 http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
 #EXTINF:-1 tvg-name="浙江教育" group-title="地方台",浙江教育
 http://45.192.97.170:8880/play/11765.m3u8
 #EXTINF:-1 tvg-name="浙江数码时代" group-title="地方台",浙江数码时代
-http://45.192.97.170:8880/play/11754.m3u8
-#EXTINF:-1 tvg-name="浙江数码时代" group-title="地方台",浙江数码时代
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8\r\n
+#EXTINF:-1 tvg-name="浙江数码时代" group-title="地方台",浙江数码时代
+http://45.192.97.170:8880/play/11754.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" group-title="地方台",浙江新闻
 http://8.138.7.223/so/tool/live/20261103204729_00006.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="地方台",浙江新闻
+http://45.192.97.170:8880/play/11753.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" group-title="地方台",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" group-title="地方台",浙江新闻
 https://ali-xwl.cztv.com/live/channel071080Pnew.m3u8
-#EXTINF:-1 tvg-name="浙江新闻" group-title="地方台",浙江新闻
-http://45.192.97.170:8880/play/11753.m3u8
 #EXTINF:-1 tvg-name="浙江民生" group-title="地方台",浙江民生
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
 #EXTINF:-1 tvg-name="浙江民生休闲" group-title="地方台",浙江民生休闲
 http://8.138.7.223/so/tool/live/20261103204729_00005.m3u8
 #EXTINF:-1 tvg-name="浙江民生休闲" group-title="地方台",浙江民生休闲
-https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-#EXTINF:-1 tvg-name="浙江民生休闲" group-title="地方台",浙江民生休闲
 https://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="地方台",浙江民生休闲
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江民生休闲" group-title="地方台",浙江民生休闲
 http://45.192.97.170:8880/play/11762.m3u8
 #EXTINF:-1 tvg-name="浙江生活" group-title="地方台",浙江生活
@@ -1054,9 +1152,9 @@ http://8.138.7.223/so/tool/live/20261205081545_00028.m3u8
 #EXTINF:-1 tvg-name="浙江生活" group-title="地方台",浙江生活
 http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江生活" group-title="地方台",浙江生活
-http://45.192.97.170:8880/play/11763.m3u8
-#EXTINF:-1 tvg-name="浙江生活" group-title="地方台",浙江生活
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8\r\n
+#EXTINF:-1 tvg-name="浙江生活" group-title="地方台",浙江生活
+http://45.192.97.170:8880/play/11763.m3u8
 #EXTINF:-1 tvg-name="浙江留学" group-title="地方台",浙江留学
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江留学" group-title="地方台",浙江留学
@@ -1074,9 +1172,9 @@ http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 #EXTINF:-1 tvg-name="浙江钱江" group-title="地方台",浙江钱江
 http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 #EXTINF:-1 tvg-name="浙江钱江" group-title="地方台",浙江钱江
-http://45.192.97.170:8880/play/11756.m3u8
-#EXTINF:-1 tvg-name="浙江钱江" group-title="地方台",浙江钱江
 https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江钱江" group-title="地方台",浙江钱江
+http://45.192.97.170:8880/play/11756.m3u8
 #EXTINF:-1 tvg-name="浙江钱江" group-title="地方台",浙江钱江
 https://ali-xwl.cztv.com/live/channel02720Pnew.m3u8
 #EXTINF:-1 tvg-name="浙江钱江都市" group-title="地方台",浙江钱江都市
@@ -1097,8 +1195,8 @@ http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 #EXTINF:-1 tvg-name="浙江｜绍兴上虞综合" group-title="地方台",浙江｜绍兴上虞综合
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
-#EXTINF:-1 tvg-name="浙江｜绍兴公共频道" group-title="地方台",浙江｜绍兴公共频道
-http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
+#EXTINF:-1 tvg-name="浙江｜绍兴文化影视" group-title="地方台",浙江｜绍兴文化影视
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed
 #EXTINF:-1 tvg-name="浙江｜衢州龙游生活" group-title="地方台",浙江｜衢州龙游生活
 https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 #EXTINF:-1 tvg-name="浙江｜青田电视台" group-title="地方台",浙江｜青田电视台
@@ -1128,13 +1226,11 @@ http://110.72.58.126:8181/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳少儿" group-title="地方台",深圳少儿
 http://8.138.7.223/so/tool/live/20261205082215_00006.m3u8
 #EXTINF:-1 tvg-name="深圳少儿" group-title="地方台",深圳少儿
+http://183.11.239.36:808/hls/157/index.m3u8
+#EXTINF:-1 tvg-name="深圳少儿" group-title="地方台",深圳少儿
 http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="深圳少儿" group-title="地方台",深圳少儿
 http://120.237.39.10:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="深圳少儿" group-title="地方台",深圳少儿
-http://183.11.239.36:808/hls/157/index.m3u8
-#EXTINF:-1 tvg-name="深圳财经生活" group-title="地方台",深圳财经生活
-http://116.77.33.98:44330/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="深圳都市" group-title="地方台",深圳都市
 http://120.237.39.10:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="温州新闻综合" group-title="地方台",温州新闻综合
@@ -1149,8 +1245,6 @@ http://8.138.7.223/so/tool/live/20261205081545_00011.m3u8
 http://103.38.82.178:5006/proxy/hbtv-435.m3u8
 #EXTINF:-1 tvg-name="湖北经视" group-title="地方台",湖北经视
 http://219.140.4.76:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖北经视" group-title="地方台",湖北经视
-http://219.139.230.63:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北综合" group-title="地方台",湖北综合
 http://183.94.146.79:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北综合" group-title="地方台",湖北综合
@@ -1172,7 +1266,7 @@ http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="湖南教育" group-title="地方台",湖南教育
 http://38.75.136.137:98/gslb/dsdqbv/hnjy.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="湖南教育" group-title="地方台",湖南教育
-http://107.150.60.122/live/hnjy.m3u8
+http://192.151.150.154/live/hnjy.m3u8
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="地方台",湖南爱晚
 http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="地方台",湖南爱晚
@@ -1210,15 +1304,13 @@ http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="湖南都市" group-title="地方台",湖南都市
 http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南都市" group-title="地方台",湖南都市
-http://198.204.228.26/live/hnds.m3u8
-#EXTINF:-1 tvg-name="湖南都市" group-title="地方台",湖南都市
 http://173.208.212.130:8181/1080p/hnds.m3u8
+#EXTINF:-1 tvg-name="湖南都市" group-title="地方台",湖南都市
+http://198.204.228.26/live/hnds.m3u8
 #EXTINF:-1 tvg-name="湖南金鹰纪实" group-title="地方台",湖南金鹰纪实
 http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="湖南金鹰纪实" group-title="地方台",湖南金鹰纪实
 http://192.151.150.154/live/hnjyjs.m3u8
-#EXTINF:-1 tvg-name="湖南｜湘潭新闻综合" group-title="地方台",湖南｜湘潭新闻综合
-http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8?zhund
 #EXTINF:-1 tvg-name="湖州新闻综合" group-title="地方台",湖州新闻综合
 https://ali-xwl.cztv.com/live/huzhouds.m3u8
 #EXTINF:-1 tvg-name="湖州新闻综合" group-title="地方台",湖州新闻综合
@@ -1249,8 +1341,6 @@ http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/cad939a2eb714f4b9d3
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="璧山综合" group-title="地方台",璧山综合
 http://222.179.42.129:8181/hls1.m3u8
-#EXTINF:-1 tvg-name="甘孜综合" group-title="地方台",甘孜综合
-http://120.33.232.246:5000/relay/sichuan-cities-gztv1.m3u8
 #EXTINF:-1 tvg-name="甘肃公共应急" group-title="地方台",甘肃公共应急
 http://120.33.232.246:5000/relay/gansu-6.m3u8
 #EXTINF:-1 tvg-name="甘肃少儿" group-title="地方台",甘肃少儿
@@ -1286,9 +1376,9 @@ http://live.zohi.tv/audio/s10001-FM901/index.m3u8
 #EXTINF:-1 tvg-name="福州新闻广播" group-title="地方台",福州新闻广播
 http://live.zohi.tv/audio/s10001-FM944/index.m3u8
 #EXTINF:-1 tvg-name="福州生活" group-title="地方台",福州生活
-https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-#EXTINF:-1 tvg-name="福州生活" group-title="地方台",福州生活
 http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="福州生活" group-title="地方台",福州生活
+https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-name="福州综合" group-title="地方台",福州综合
 https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-name="福建乡村振兴" group-title="地方台",福建乡村振兴
@@ -1330,11 +1420,11 @@ http://113.205.161.214:8089/newlive/live/hls/25/live.m3u8
 #EXTINF:-1 tvg-name="福建综合" group-title="地方台",福建综合
 http://120.40.39.246:352/newlive/live/hls/19/live.m3u8
 #EXTINF:-1 tvg-name="福建综合" group-title="地方台",福建综合
-http://8.138.7.223/tv/fjtv1.php?id=fjzh
+http://120.33.232.246:5000/relay/fjtv-province-665248990102917120.m3u8
 #EXTINF:-1 tvg-name="福建综合" group-title="地方台",福建综合
 http://183.250.156.180:9999/newlive/live/hls/19/live.m3u8
 #EXTINF:-1 tvg-name="福建综合" group-title="地方台",福建综合
-http://120.33.232.246:5000/relay/fjtv-province-665248990102917120.m3u8
+http://8.138.7.223/tv/fjtv1.php?id=fjzh
 #EXTINF:-1 tvg-name="第一财经" group-title="地方台",第一财经
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dycjhd
 #EXTINF:-1 tvg-name="第一财经" group-title="地方台",第一财经
@@ -1346,19 +1436,19 @@ https://epg.pw/stream/866a097a0907c9832440f8df38272dd555abf05200dfbafcc137e214c9
 #EXTINF:-1 tvg-name="绍兴文化影视" group-title="地方台",绍兴文化影视
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8zzhed
 #EXTINF:-1 tvg-name="绍兴文化影视" group-title="地方台",绍兴文化影视
-http://120.33.232.246:5000/relay/shaoxing-culture.m3u8
-#EXTINF:-1 tvg-name="绍兴新闻" group-title="地方台",绍兴新闻
-http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8?zzhed?
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
 #EXTINF:-1 tvg-name="绍兴新闻综合" group-title="地方台",绍兴新闻综合
 http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8?zzhed
+#EXTINF:-1 tvg-name="绍兴新闻综合" group-title="地方台",绍兴新闻综合
+http://120.33.232.246:5000/relay/shaoxing-news.m3u8
 #EXTINF:-1 tvg-name="经典电影" group-title="地方台",经典电影
 http://120.238.84.45:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="经济科教" group-title="地方台",经济科教
 http://120.237.39.10:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="缙云新闻综合" group-title="地方台",缙云新闻综合
-http://l.cztvcloud.com:80/channels/lantian/SXjinyun1/720p.m3u8
-#EXTINF:-1 tvg-name="缙云新闻综合" group-title="地方台",缙云新闻综合
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
+#EXTINF:-1 tvg-name="缙云新闻综合" group-title="地方台",缙云新闻综合
+http://l.cztvcloud.com:80/channels/lantian/SXjinyun1/720p.m3u8
 #EXTINF:-1 tvg-name="缙云综合" group-title="地方台",缙云综合
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="胶宁高架福州路口" group-title="地方台",胶宁高架福州路口
@@ -1419,6 +1509,8 @@ https://ali-xwl.cztv.com/live/quzhouds.m3u8
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="衢江新闻综合" group-title="地方台",衢江新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="西峰综合" group-title="地方台",西峰综合
+https://play.kankanlive.com/live/1683944827526991.m3u8
 #EXTINF:-1 tvg-name="诸暨新闻综合" group-title="地方台",诸暨新闻综合
 https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 #EXTINF:-1 tvg-name="象山新闻" group-title="地方台",象山新闻
@@ -1441,6 +1533,16 @@ http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 http://stream5.jlntv.cn/hn/sd/live.m3u8
 #EXTINF:-1 tvg-name="辽宁体育" group-title="地方台",辽宁体育
 http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
+#EXTINF:-1 tvg-name="辽宁公共" group-title="地方台",辽宁公共
+http://dassby.qqff.top:99/live/辽宁公共/index.m3u8
+#EXTINF:-1 tvg-name="辽宁北方" group-title="地方台",辽宁北方
+http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
+#EXTINF:-1 tvg-name="辽宁影视" group-title="地方台",辽宁影视
+http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
+#EXTINF:-1 tvg-name="辽宁生活" group-title="地方台",辽宁生活
+http://dassby.qqff.top:99/live/辽宁生活/index.m3u8
+#EXTINF:-1 tvg-name="辽宁都市" group-title="地方台",辽宁都市
+http://dassby.qqff.top:99/live/辽宁都市/index.m3u8
 #EXTINF:-1 tvg-name="辽宁都市" group-title="地方台",辽宁都市
 https://ls.qingting.fm/live/1099/64k.m3u8
 #EXTINF:-1 tvg-name="辽源新闻综合" group-title="地方台",辽源新闻综合
@@ -1514,13 +1616,13 @@ http://www.ikerobot.com:1234/956909303
 #EXTINF:-1 tvg-name="陕西秦腔频道" group-title="地方台",陕西秦腔频道
 http://120.33.232.246:5000/relay/shaanxi-qinqiang.m3u8
 #EXTINF:-1 tvg-name="陕西都市青春频道" group-title="地方台",陕西都市青春频道
-http://120.33.232.246:5000/relay/shaanxi-urban-youth.m3u8
-#EXTINF:-1 tvg-name="陕西都市青春频道" group-title="地方台",陕西都市青春频道
 http://www.ikerobot.com:1234/956909358
-#EXTINF:-1 tvg-name="陕西银龄频道" group-title="地方台",陕西银龄频道
-http://www.ikerobot.com:1234/956909362
+#EXTINF:-1 tvg-name="陕西都市青春频道" group-title="地方台",陕西都市青春频道
+http://120.33.232.246:5000/relay/shaanxi-urban-youth.m3u8
 #EXTINF:-1 tvg-name="陕西银龄频道" group-title="地方台",陕西银龄频道
 http://120.33.232.246:5000/relay/shaanxi-silver-age.m3u8
+#EXTINF:-1 tvg-name="陕西银龄频道" group-title="地方台",陕西银龄频道
+http://www.ikerobot.com:1234/956909362
 #EXTINF:-1 tvg-name="雅安新闻综合" group-title="地方台",雅安新闻综合
 https://play.yunxya.com/channellive/xinwen.m3u8
 #EXTINF:-1 tvg-name="雅安新闻综合" group-title="地方台",雅安新闻综合
@@ -1552,17 +1654,15 @@ https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
 #EXTINF:-1 tvg-name="音乐_捷克_Ocko Star" group-title="地方台",音乐_捷克_Ocko Star
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 #EXTINF:-1 tvg-name="风云音乐" group-title="地方台",风云音乐
-http://122.141.60.94:8888/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="风云音乐" group-title="地方台",风云音乐
 http://120.238.84.45:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="麻城综合" group-title="地方台",麻城综合
 https://video.yscxy.cn:8888/mctv1.m3u8
-#EXTINF:-1 tvg-name="黑龙江农业科教" group-title="地方台",黑龙江农业科教
-http://120.33.232.246:5000/proxy/heilongjiang-hljgg_hd.m3u8
 #EXTINF:-1 tvg-name="黑龙江少儿" group-title="地方台",黑龙江少儿
 https://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 tvg-name="黑龙江新闻" group-title="地方台",黑龙江新闻
 https://ls.qingting.fm/live/4974/64k.m3u8
+#EXTINF:-1 tvg-name="龙岩综合" group-title="地方台",龙岩综合
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=379342581798374266
 #EXTINF:-1 tvg-name="龙泉新闻" group-title="地方台",龙泉新闻
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="龙泉新闻综合" group-title="地方台",龙泉新闻综合
